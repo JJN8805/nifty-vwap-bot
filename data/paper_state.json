@@ -10,8 +10,16 @@
     "2026-12-11": 0,
     "2026-12-14": 0,
     "2026-12-15": 0,
-    "2026-12-16": 0
+    "2026-12-16": 1
   },
-  "open_trade": null,
-  "last_processed_bar": "2026-12-16 10:00:00+05:30"
+  "open_trade": {
+    "direction": "short",
+    "entry_time": "2026-12-16 15:20:00+05:30",
+    "entry_price": 25646.44921875,
+    "stop_price": 25663.853954390266,
+    "original_stop_price": 25663.853954390266,
+    "target_price": 25602.93737964933,
+    "breakeven_active": false
+  },
+  "last_processed_bar": "2026-12-16 15:20:00+05:30"
 }
